@@ -39,7 +39,9 @@ export const Logo = ({
       <span className='block text-2xl font-bold'>
         <span className='lg:hidden'>DS</span>
         <span className='hidden lg:inline-block'>Daian Scuarissi</span>
-        <span className='text-brand'>.</span>
+        <span data-logo-dot className='text-brand'>
+          .
+        </span>
       </span>
     </motion.div>
   );
