@@ -334,3 +334,9 @@
     color: var(--color-foreground);
   }
 }
+
+/* The 404 page's runaway dot is the logo's dot, escaped. While it is loose,
+   the logo goes without its own (see RunawayDot). */
+html[data-dot-escaped] [data-logo-dot] {
+  visibility: hidden;
+}
