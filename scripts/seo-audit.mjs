@@ -1,4 +1,4 @@
-/* eslint-disable no-console -- CLI script: console is its output */
+/* oxlint-disable no-console -- CLI script: console is its output */
 // Post-build SEO audit. Walks every prerendered page under .next/server/app
 // and reports defects a reader would never notice: titles and descriptions
 // that get cut off, broken heading outlines, missing canonicals or share

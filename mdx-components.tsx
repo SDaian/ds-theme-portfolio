@@ -67,6 +67,7 @@ export function useMDXComponents(components: MDXComponents): MDXComponents {
         className='text-blue-600 underline underline-offset-2 transition-all hover:text-blue-800 hover:underline-offset-4 dark:text-blue-400 dark:hover:text-blue-300'
         href={href}
         rel={href?.startsWith('http') ? 'noopener noreferrer' : undefined}
+        // oxlint-disable-next-line react/jsx-no-target-blank -- false positive: rel above is set under the same condition
         target={href?.startsWith('http') ? '_blank' : undefined}
       >
         {children}

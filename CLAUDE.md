@@ -9,7 +9,8 @@ Package manager is **pnpm**.
 - `pnpm dev` — Next.js dev server on http://localhost:3000
 - `pnpm build` — production build
 - `pnpm start` — serve the production build
-- `pnpm lint` — `eslint .` across the whole repo (see `eslint.config.mjs`). `next lint` was removed in Next 16; `next build` no longer lints, so this is the only lint gate.
+- `pnpm lint` — Oxlint across the whole repo (`.oxlintrc.json`). `next build` does not lint, so this is the only lint gate. Two style rules with no native Oxlint version, `react/jsx-sort-props` and `padding-line-between-statements`, run as ESLint plugins inside Oxlint (`jsPlugins`, alpha), via `eslint-plugin-react` (aliased `react-js`) and `@stylistic/eslint-plugin`. Silence a rule with `// oxlint-disable-next-line <rule> -- <reason>`.
+- `pnpm format` / `pnpm format:check` — oxfmt (`.oxfmtrc.json`): Prettier-compatible formatting plus Tailwind class sorting (reads `src/app/globals.css`) and import sorting. Markdown and MDX are ignored on purpose. `oxlint` and `oxfmt` are pinned to exact versions; bump them deliberately.
 - `pnpm audit:seo` — after `pnpm build`, walks every prerendered page and reports missing titles/canonicals/og:images, titles over 60 chars, descriptions over 150, wrong `<h1>` counts, heading-level jumps, missing skip links, og:image sizes that don't match the file, non-ISO article dates, and missing or unparsable JSON-LD (`scripts/seo-audit.mjs`). Warns only, never fails. Every route gets its head tags from `pageMetadata()` in `src/lib/site-metadata.ts` — the single owner of canonical/OG/Twitter; it drops the " | Daian Scuarissi" suffix from a `<title>` that would pass 60 chars. Structured data comes from `src/lib/structured-data.ts`, rendered with `<JsonLd />`: Person + WebSite on home, BlogPosting on posts, BreadcrumbList everywhere else. `src/app/sitemap.ts` and `src/app/llms.txt/route.ts` read the same `blogSlugs` list the blog does. Posts without an `image` in frontmatter share `public/blog/og-default.jpg` (1200×630). To keep a page out of the index, set `noindex: true` on its entry in `src/lib/routes.ts` (static routes) or in the post's frontmatter; both the page's robots tag and the sitemap filter read that one flag, and the audit warns if they ever disagree.
 - `pnpm indexnow` — after a deploy is live, pushes the live sitemap's URLs to IndexNow (Bing, Yandex, DuckDuckGo, Yahoo). `--dry-run` prints the payload. The ownership key is the public `public/<key>.txt` file; it is not a secret.
 
@@ -19,7 +20,7 @@ There is no test runner configured in this project — no Jest, Vitest, or Playw
 
 Husky is active, so commits run real checks:
 
-- `.husky/pre-commit` → `lint-staged` (`.lintstagedrc.json`): Prettier + `eslint --fix` on staged JS/TS, Prettier on staged JSON/MD/YML
+- `.husky/pre-commit` → `lint-staged` (`.lintstagedrc.json`): `oxfmt` + `oxlint --fix` on staged JS/TS, `oxfmt` on staged JSON/CSS/YAML. `oxfmt` needs `--no-error-on-unmatched-pattern` there, or a commit whose staged files are all ignored fails.
 - `.husky/commit-msg` → `commitlint` with `@commitlint/config-conventional`
 
 Commit messages:

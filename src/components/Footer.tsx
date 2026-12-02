@@ -1,6 +1,9 @@
 import { SocialIcons } from '@/components/Shared/SocialIcons';
 
 const Footer = () => {
+  // Server-rendered at build time, so this is the year of the last deploy. Deliberate: every
+  // deploy refreshes it, and it avoids shipping JavaScript just to print a year.
+  // oxlint-disable-next-line react/purity -- build-time value, see above
   const currentYear = new Date().getFullYear();
 
   return (

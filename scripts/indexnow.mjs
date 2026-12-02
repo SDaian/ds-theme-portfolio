@@ -1,4 +1,4 @@
-/* eslint-disable no-console -- CLI script: console is its output */
+/* oxlint-disable no-console -- CLI script: console is its output */
 // Push the sitemap's URLs to IndexNow, which feeds Bing, Yandex, DuckDuckGo
 // and Yahoo. Google is covered by the sitemap itself. Run after a deploy is
 // live, so the engines crawl the new content rather than the old.
@@ -20,9 +20,9 @@ const dryRun = args.has('--dry-run');
 const local = args.has('--local');
 
 // Same SITE_URL the app uses, read from its one definition.
-const siteUrl = (readFileSync('src/lib/site-metadata.ts', 'utf8').match(
-  /SITE_URL\s*=\s*'([^']+)'/,
-) || [])[1];
+const siteUrl = (
+  readFileSync('src/lib/site-metadata.ts', 'utf8').match(/SITE_URL\s*=\s*'([^']+)'/) || []
+)[1];
 
 if (!siteUrl) {
   console.error('Could not read SITE_URL from src/lib/site-metadata.ts');

@@ -1,0 +1,19 @@
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "printWidth": 100,
+  "tabWidth": 2,
+  "semi": true,
+  "singleQuote": true,
+  "jsxSingleQuote": true,
+  "trailingComma": "all",
+  "arrowParens": "always",
+  "bracketSpacing": true,
+  "sortTailwindcss": {
+    "stylesheet": "./src/app/globals.css"
+  },
+  "sortImports": {
+    "groups": ["type", "builtin", "external", "internal", "parent", "sibling", "index", "unknown"]
+  },
+  "ignorePatterns": ["*.md", "*.mdx", ".vscode/", "next-env.d.ts", "pnpm-lock.yaml"],
+  "sortPackageJson": false
+}
