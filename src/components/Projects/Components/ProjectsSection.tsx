@@ -1,13 +1,13 @@
 'use client';
-import { Fragment } from 'react';
-import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
+import Link from 'next/link';
+import { Fragment } from 'react';
+
+import { Reveal } from '@/components/Utils/Reveal';
 
 import { PROJECT_ITEMS } from '../Data/ProjectItems';
 
 import { ProjectCard } from './ProjectCard';
-
-import { Reveal } from '@/components/Utils/Reveal';
 
 const ProjectsSection = () => {
   const featured = PROJECT_ITEMS.filter((project) => project.featured);
@@ -19,7 +19,7 @@ const ProjectsSection = () => {
           <h2 className='mb-4 text-4xl font-bold md:text-5xl' id='projects-heading'>
             Projects
           </h2>
-          <div className='bg-brand mx-auto h-1 w-16 rounded-full' />
+          <div className='mx-auto h-1 w-16 rounded-full bg-brand' />
         </header>
 
         {/* Half the old gap on each side of the divider keeps the same total spacing. */}
@@ -36,7 +36,7 @@ const ProjectsSection = () => {
 
         <div className='mt-14 text-center'>
           <Link
-            className='text-brand-text hover:text-brand-text-hover inline-flex items-center gap-2 font-semibold transition-colors'
+            className='inline-flex items-center gap-2 font-semibold text-brand-text transition-colors hover:text-brand-text-hover'
             href='/projects'
           >
             See all projects

@@ -1,8 +1,8 @@
+import { BlogContent } from '@/components/Blog/Components/BlogContent';
+import { JsonLd } from '@/components/JsonLd';
 import { getAllBlogPosts } from '@/lib/mdx';
 import { pageMetadata } from '@/lib/site-metadata';
 import { breadcrumbNode, jsonLdGraph } from '@/lib/structured-data';
-import { JsonLd } from '@/components/JsonLd';
-import { BlogContent } from '@/components/Blog/Components/BlogContent';
 
 export const metadata = pageMetadata({
   title: 'Blog',

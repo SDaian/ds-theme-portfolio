@@ -1,14 +1,14 @@
 'use client';
-import { useState } from 'react';
+import { Download } from 'lucide-react';
 import { motion } from 'motion/react';
 import { useTheme } from 'next-themes';
-import { Download } from 'lucide-react';
-
-import { NavItems } from './Components/NavItems';
-import { Logo } from './Components/Logo';
-import { ThemeSwitch } from './Components/ThemeSwitch';
+import { useState } from 'react';
 
 import { Button } from '@/styles/components/ui/button';
+
+import { Logo } from './Components/Logo';
+import { NavItems } from './Components/NavItems';
+import { ThemeSwitch } from './Components/ThemeSwitch';
 
 const Navbar = () => {
   const [navbar, setNavbar] = useState(false);
@@ -41,7 +41,7 @@ const Navbar = () => {
         transition={{ duration: 0.9 }}
       >
         <Button
-          className='bg-brand hover:bg-brand-lighter text-brand-foreground px-8 py-4'
+          className='bg-brand px-8 py-4 text-brand-foreground hover:bg-brand-lighter'
           variant='default'
           onClick={() => window.open('/resume-daian-scuarissi.pdf', '_blank')}
         >

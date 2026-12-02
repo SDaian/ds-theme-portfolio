@@ -1,9 +1,0 @@
-.next
-.vercel
-node_modules/
-
-.vscode/
-
-# Markdown files
-*.md
-*.mdx

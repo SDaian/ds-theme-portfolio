@@ -1,6 +1,6 @@
+import { JsonLd } from '@/components/JsonLd';
 import { pageMetadata } from '@/lib/site-metadata';
 import { breadcrumbNode, jsonLdGraph } from '@/lib/structured-data';
-import { JsonLd } from '@/components/JsonLd';
 
 const TITLE = 'Frontend Interview Preparation';
 const PATH = '/frontend-interview-preparation';

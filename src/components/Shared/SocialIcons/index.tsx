@@ -19,7 +19,7 @@ export const SocialIcons = ({ className }: SocialIconsProps) => {
             target='_blank'
           >
             <Icon
-              className={`group-hover:text-brand-text dark:group-hover:text-brand-text text-gray-600 transition-colors duration-150 dark:text-gray-300 ${className}`}
+              className={`text-gray-600 transition-colors duration-150 group-hover:text-brand-text dark:text-gray-300 dark:group-hover:text-brand-text ${className}`}
               size={20}
             />
           </a>

@@ -3,10 +3,10 @@ import type { Metadata } from 'next';
 import AboutSection from '@/components/AboutSection';
 import ContactSection from '@/components/ContactSection';
 import ExperienceSection from '@/components/Experience/Components/ExperienceSection';
-import HeroSection from '@/components/HeroSection';
-import ProjectsSection from '@/components/Projects/Components/ProjectsSection';
 import { HashScrollHandler } from '@/components/HashScrollHandler';
+import HeroSection from '@/components/HeroSection';
 import { JsonLd } from '@/components/JsonLd';
+import ProjectsSection from '@/components/Projects/Components/ProjectsSection';
 import { pageMetadata, SITE_AUTHOR } from '@/lib/site-metadata';
 import { jsonLdGraph, personNode, websiteNode } from '@/lib/structured-data';
 

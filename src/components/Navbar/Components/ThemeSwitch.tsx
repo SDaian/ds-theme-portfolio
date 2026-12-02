@@ -30,9 +30,9 @@ export const ThemeSwitch = ({ setTheme, currentTheme }: ThemeSwitchProps) => {
       onClick={() => setTheme(currentTheme === 'dark' ? 'light' : 'dark')}
     >
       {currentTheme === 'dark' ? (
-        <Sun className='group-hover:text-brand-text md:group-hover:text-brand-text dark:group-hover:text-brand-text h-5 w-5 text-gray-600 transition-colors duration-150 md:text-slate-300 dark:text-gray-300' />
+        <Sun className='h-5 w-5 text-gray-600 transition-colors duration-150 group-hover:text-brand-text md:text-slate-300 md:group-hover:text-brand-text dark:text-gray-300 dark:group-hover:text-brand-text' />
       ) : (
-        <Moon className='group-hover:text-brand-text md:group-hover:text-brand-text dark:group-hover:text-brand-text h-5 w-5 text-gray-600 transition-colors duration-150 md:text-slate-700 dark:text-gray-300' />
+        <Moon className='h-5 w-5 text-gray-600 transition-colors duration-150 group-hover:text-brand-text md:text-slate-700 md:group-hover:text-brand-text dark:text-gray-300 dark:group-hover:text-brand-text' />
       )}
     </Button>
   );

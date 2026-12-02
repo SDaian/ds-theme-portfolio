@@ -1,7 +1,7 @@
 'use client';
 
-import { useForm, SubmitHandler } from 'react-hook-form';
 import { Mail, MapPin, Phone } from 'lucide-react';
+import { useForm, SubmitHandler } from 'react-hook-form';
 
 import { Button } from '@/styles/components/ui/button';
 
@@ -43,7 +43,7 @@ const ContactSection = () => {
           <h2 className='mb-4 text-4xl font-bold md:text-5xl' id='contact-heading'>
             Let&#39;s stay in touch!
           </h2>
-          <div className='bg-brand mx-auto h-1 w-16 rounded-full' />
+          <div className='mx-auto h-1 w-16 rounded-full bg-brand' />
         </header>
         <div className='flex flex-col space-y-5'>
           <div className='space-y-2'>
@@ -133,7 +133,7 @@ const ContactSection = () => {
               </p>
               <Button
                 aria-describedby='contact-hint'
-                className='bg-brand hover:bg-brand/80 text-brand-foreground w-full rounded-lg px-12 py-6 text-lg md:w-auto'
+                className='w-full rounded-lg bg-brand px-12 py-6 text-lg text-brand-foreground hover:bg-brand/80 md:w-auto'
                 type='submit'
               >
                 Open in email app

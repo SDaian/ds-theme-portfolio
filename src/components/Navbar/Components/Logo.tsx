@@ -1,9 +1,9 @@
 'use client';
 import { Menu, X } from 'lucide-react';
 import { motion, useReducedMotion } from 'motion/react';
-import { Link } from 'react-scroll';
 import NextLink from 'next/link';
 import { usePathname } from 'next/navigation';
+import { Link } from 'react-scroll';
 
 import { ThemeSwitch } from './ThemeSwitch';
 

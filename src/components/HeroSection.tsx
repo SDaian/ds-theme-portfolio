@@ -1,7 +1,7 @@
 'use client';
+import { ArrowRight, CircleArrowDown } from 'lucide-react';
 import Image from 'next/image';
 import { Link } from 'react-scroll/modules';
-import { ArrowRight, CircleArrowDown } from 'lucide-react';
 
 import { Button } from '@/styles/components/ui/button';
 
@@ -37,7 +37,7 @@ const HeroSection = () => {
                 crawlable <a>, not a <button> nested inside an href-less <a>. */}
             <Button
               asChild
-              className='bg-brand hover:bg-brand/80 text-brand-foreground flex-1 cursor-pointer px-8 py-6 text-lg md:flex-initial'
+              className='flex-1 cursor-pointer bg-brand px-8 py-6 text-lg text-brand-foreground hover:bg-brand/80 md:flex-initial'
               size='lg'
             >
               <Link href='#experience' to='experience'>

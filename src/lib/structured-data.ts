@@ -1,9 +1,9 @@
 import type { BlogPost } from './blog-types';
 
-import { DEFAULT_POST_IMAGE, SITE_AUTHOR, SITE_URL } from './site-metadata';
-
 import { EXPERIENCE_ITEMS } from '@/components/Experience/Data/ExperienceItems';
 import { SocialItems } from '@/components/Shared/SocialIcons/Data/SocialItems';
+
+import { DEFAULT_POST_IMAGE, SITE_AUTHOR, SITE_URL } from './site-metadata';
 
 // schema.org descriptions of the site, its author and its posts, rendered as
 // JSON-LD by <JsonLd />. Search engines and AI crawlers read these to know who
