@@ -1,4 +1,4 @@
-# LinkedIn Post: ESLint to Oxlint: Lint Went From 6.7s to 0.86s
+# LinkedIn Post: Swapping ESLint for Oxlint: 10x Faster Linting
 
 **Published:** 2026-12-02
 **Blog URL:** <https://daian-scuarissi.vercel.app/blog/eslint-prettier-to-oxlint-oxfmt>
@@ -9,12 +9,13 @@
 
 I replaced ESLint and Prettier with Oxlint and oxfmt on my portfolio this week. Husky, lint-staged and commitlint stayed. Before and after, same machine, same files:
 
+→ Linter alone: 5.85s → 0.58s
 → pnpm lint: 6.7s → 0.86s
 → Format check: 0.92s → 0.33s
 → devDependencies: 30 → 18
 → Lint and format packages: 16 → 4
 
-Lint runs about 7.8x faster. Oxlint reported the same warnings ESLint did, and 15 before/after screenshots of the site came out pixel-identical.
+The linter alone runs about 10x faster, 7.8x through pnpm lint. Oxlint reported the same warnings ESLint did, and 15 before/after screenshots of the site came out pixel-identical.
 
 **What surprised me:**
 
