@@ -1,4 +1,4 @@
-# LinkedIn Post: Replaced ESLint and Prettier with Oxlint and oxfmt
+# LinkedIn Post: ESLint to Oxlint: Lint Went From 6.7s to 0.86s
 
 **Published:** 2026-12-02
 **Blog URL:** <https://daian-scuarissi.vercel.app/blog/eslint-prettier-to-oxlint-oxfmt>
