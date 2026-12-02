@@ -88,6 +88,7 @@ export default async function Page({ params }: Props) {
 
 export function generateStaticParams() {
   return [
+    { slug: 'eslint-prettier-to-oxlint-oxfmt' },
     { slug: 'nextjs-15-to-16-upgrade' },
     { slug: 'angular-constructor-vs-inject' },
     { slug: 'exploring-angular-control-flow-syntax' },

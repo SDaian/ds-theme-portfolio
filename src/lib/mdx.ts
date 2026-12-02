@@ -66,6 +66,7 @@ export { formatDate } from './date-utils';
 
 export function getAllBlogPosts(): BlogPost[] {
   const blogSlugs = [
+    'eslint-prettier-to-oxlint-oxfmt',
     'nextjs-15-to-16-upgrade',
     'angular-constructor-vs-inject',
     'exploring-angular-control-flow-syntax',
