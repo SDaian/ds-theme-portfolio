@@ -2,10 +2,10 @@
 import { Briefcase, Link, Zap, ChevronDown, ChevronUp } from 'lucide-react';
 import { useState } from 'react';
 
+import { Reveal } from '@/components/Utils/Reveal';
+
 import { ResumeButton } from '../../ResumeButton';
 import { EXPERIENCE_ITEMS } from '../Data/ExperienceItems';
-
-import { Reveal } from '@/components/Utils/Reveal';
 
 const ExperienceSection = () => {
   const array = EXPERIENCE_ITEMS;
@@ -29,7 +29,7 @@ const ExperienceSection = () => {
           <h2 className='mb-4 text-4xl font-bold md:text-5xl' id='experience-heading'>
             Experience
           </h2>
-          <div className='bg-brand mx-auto h-1 w-16 rounded-full' />
+          <div className='mx-auto h-1 w-16 rounded-full bg-brand' />
         </header>
 
         <section className='overflow-hidden md:px-4 md:py-12'>
@@ -42,7 +42,7 @@ const ExperienceSection = () => {
                 <div key={i} className='timeline-item mb-8 md:even:flex-row-reverse'>
                   <Reveal index={i}>
                     <div className={`flex ${i % 2 ? 'md:flex-row-reverse' : ''}`}>
-                      <div className='image bg-brand flex h-16 w-16 shrink-0 items-center justify-center rounded-full shadow-lg md:order-1'>
+                      <div className='image flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-brand shadow-lg md:order-1'>
                         <Briefcase className='inline-block h-7 w-7 text-white' />
                       </div>
                       <div className='content ribbon relative grow rounded-xl bg-slate-200 p-4 md:w-2/5 md:grow-0'>
@@ -53,7 +53,7 @@ const ExperienceSection = () => {
                             rel='noreferrer'
                             target='_blank'
                           >
-                            <h3 className='text-brand-on-light flex cursor-pointer items-center gap-2 text-xl font-semibold underline-offset-4 hover:underline md:mb-0'>
+                            <h3 className='flex cursor-pointer items-center gap-2 text-xl font-semibold text-brand-on-light underline-offset-4 hover:underline md:mb-0'>
                               {company}
                               <Link />
                             </h3>
@@ -110,7 +110,7 @@ const ExperienceSection = () => {
             )}
           </div>
           <div className='mt-[-3rem] items-center justify-center p-4 pt-0 pl-0 md:flex md:pl-4'>
-            <div className='bg-brand flex h-16 w-16 items-center justify-center rounded-full shadow-lg'>
+            <div className='flex h-16 w-16 items-center justify-center rounded-full bg-brand shadow-lg'>
               <Zap className='inline-block h-7 w-7 text-white' />
             </div>
           </div>

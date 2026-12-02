@@ -2,12 +2,9 @@
 
 import type { BlogPost } from '@/lib/blog-types';
 
-import { useState } from 'react';
 import { Search, X, Filter, ChevronDown } from 'lucide-react';
+import { useState } from 'react';
 
-import { Input } from '@/styles/components/ui/input';
-import { Button } from '@/styles/components/ui/button';
-import { Popover, PopoverContent, PopoverTrigger } from '@/styles/components/ui/popover';
 import { useDebounce } from '@/hooks/useDebounce';
 import {
   filterTagsBySearch,
@@ -17,6 +14,9 @@ import {
   getFilterableTags,
 } from '@/lib/blog-filters';
 import { getTagColor } from '@/lib/tag-colors';
+import { Button } from '@/styles/components/ui/button';
+import { Input } from '@/styles/components/ui/input';
+import { Popover, PopoverContent, PopoverTrigger } from '@/styles/components/ui/popover';
 
 interface BlogFilterPopoverProps {
   posts: BlogPost[];
@@ -80,7 +80,7 @@ export function BlogFilterPopover({
               <Filter className='h-4 w-4' />
               Filter
               {selectedTags.length > 0 && (
-                <span className='bg-brand text-brand-foreground rounded-full px-1.5 py-0.5 text-xs'>
+                <span className='rounded-full bg-brand px-1.5 py-0.5 text-xs text-brand-foreground'>
                   {selectedTags.length}
                 </span>
               )}
@@ -162,8 +162,8 @@ export function BlogFilterPopover({
                           key={tag}
                           className={`inline-flex items-center rounded-md border px-2.5 py-1.5 text-xs font-medium transition-all duration-200 hover:scale-105 active:scale-95 ${
                             selectedTags.includes(tag)
-                              ? 'bg-brand border-brand text-brand-foreground shadow-md'
-                              : 'hover:border-brand/50 border-gray-300 bg-white text-gray-700 hover:bg-gray-50 dark:border-gray-600 dark:bg-gray-800 dark:text-gray-300 dark:hover:bg-gray-700'
+                              ? 'border-brand bg-brand text-brand-foreground shadow-md'
+                              : 'border-gray-300 bg-white text-gray-700 hover:border-brand/50 hover:bg-gray-50 dark:border-gray-600 dark:bg-gray-800 dark:text-gray-300 dark:hover:bg-gray-700'
                           } `}
                           type='button'
                           onClick={() => handleTagToggle(tag)}

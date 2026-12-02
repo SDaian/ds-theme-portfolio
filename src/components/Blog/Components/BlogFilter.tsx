@@ -2,11 +2,9 @@
 
 import type { BlogPost } from '@/lib/blog-types';
 
-import { useState } from 'react';
 import { Search, X } from 'lucide-react';
+import { useState } from 'react';
 
-import { Input } from '@/styles/components/ui/input';
-import { Button } from '@/styles/components/ui/button';
 import { useDebounce } from '@/hooks/useDebounce';
 import {
   filterTagsBySearch,
@@ -15,6 +13,8 @@ import {
   generateFilterSummary,
 } from '@/lib/blog-filters';
 import { getTagColor } from '@/lib/tag-colors';
+import { Button } from '@/styles/components/ui/button';
+import { Input } from '@/styles/components/ui/input';
 
 interface BlogFilterProps {
   posts: BlogPost[];
@@ -108,8 +108,8 @@ export function BlogFilter({
                 key={tag}
                 className={`inline-flex items-center rounded-md border px-3 py-1.5 text-xs font-medium transition-all duration-200 hover:scale-105 active:scale-95 ${
                   selectedTags.includes(tag)
-                    ? 'bg-brand border-brand text-brand-foreground shadow-md'
-                    : 'hover:border-brand/50 border-gray-300 bg-white text-gray-700 hover:bg-gray-50 dark:border-gray-600 dark:bg-gray-800 dark:text-gray-300 dark:hover:bg-gray-700'
+                    ? 'border-brand bg-brand text-brand-foreground shadow-md'
+                    : 'border-gray-300 bg-white text-gray-700 hover:border-brand/50 hover:bg-gray-50 dark:border-gray-600 dark:bg-gray-800 dark:text-gray-300 dark:hover:bg-gray-700'
                 } `}
                 type='button'
                 onClick={() => {

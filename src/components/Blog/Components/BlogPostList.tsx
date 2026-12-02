@@ -2,12 +2,12 @@
 
 import type { BlogPost } from '@/lib/blog-types';
 
-import Link from 'next/link';
 import { Search, FileText, Lightbulb } from 'lucide-react';
+import Link from 'next/link';
 
+import { getFilterableTags } from '@/lib/blog-filters';
 import { formatDate } from '@/lib/date-utils';
 import { getTagColor } from '@/lib/tag-colors';
-import { getFilterableTags } from '@/lib/blog-filters';
 
 interface BlogPostListProps {
   posts: BlogPost[];
@@ -146,7 +146,7 @@ export function BlogPostList({
           <Link className='block hover:no-underline' href={`/blog/${post.slug}`}>
             <div className='flex flex-col space-y-4'>
               <div>
-                <h2 className='group-hover:text-brand-text text-2xl font-semibold text-gray-900 transition-colors dark:text-gray-100'>
+                <h2 className='text-2xl font-semibold text-gray-900 transition-colors group-hover:text-brand-text dark:text-gray-100'>
                   {post.title}
                 </h2>
                 <p className='mt-2 leading-relaxed text-gray-600 dark:text-gray-400'>

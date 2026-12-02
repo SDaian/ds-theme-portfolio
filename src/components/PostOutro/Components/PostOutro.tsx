@@ -1,6 +1,6 @@
+import { ArrowRight } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
-import { ArrowRight } from 'lucide-react';
 
 import { PROJECT_ITEMS } from '@/components/Projects/Data/ProjectItems';
 import { projectTagline } from '@/components/Projects/Models/Project';
@@ -50,7 +50,7 @@ export const PostOutro = ({ currentSlug }: PostOutroProps) => {
           </p>
           {LINKEDIN_URL && (
             <a
-              className='text-brand-text hover:text-brand-text-hover mt-1 inline-flex items-center gap-1.5 font-semibold transition-colors'
+              className='mt-1 inline-flex items-center gap-1.5 font-semibold text-brand-text transition-colors hover:text-brand-text-hover'
               href={LINKEDIN_URL}
               rel='noreferrer'
               target='_blank'

@@ -1,12 +1,12 @@
 import type { Metadata } from 'next';
 
+import CodeEnhancer from '@/components/CodeEnhancer';
+import { JsonLd } from '@/components/JsonLd';
+import PostOutro from '@/components/PostOutro/Components/PostOutro';
 import { getBlogPost, getBlogPostMetadata, generateBlogUrl, formatDate } from '@/lib/mdx';
 import { DEFAULT_POST_IMAGE, pageMetadata } from '@/lib/site-metadata';
 import { blogPostingNode, breadcrumbNode, jsonLdGraph } from '@/lib/structured-data';
 import { getTagColor } from '@/lib/tag-colors';
-import CodeEnhancer from '@/components/CodeEnhancer';
-import { JsonLd } from '@/components/JsonLd';
-import PostOutro from '@/components/PostOutro/Components/PostOutro';
 
 type Props = {
   params: Promise<{ slug: string }>;

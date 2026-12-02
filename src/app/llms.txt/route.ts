@@ -1,8 +1,8 @@
-import { getAllBlogPosts } from '@/lib/mdx';
-import { SITE_AUTHOR, SITE_URL } from '@/lib/site-metadata';
 import { PROJECT_ITEMS } from '@/components/Projects/Data/ProjectItems';
 import { projectTagline } from '@/components/Projects/Models/Project';
 import { SocialItems } from '@/components/Shared/SocialIcons/Data/SocialItems';
+import { getAllBlogPosts } from '@/lib/mdx';
+import { SITE_AUTHOR, SITE_URL } from '@/lib/site-metadata';
 
 // /llms.txt: a plain-Markdown summary of the site for AI assistants
 // (convention: https://llmstxt.org). Built from the same data the pages use,

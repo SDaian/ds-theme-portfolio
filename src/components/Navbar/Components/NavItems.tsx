@@ -1,12 +1,12 @@
 import { motion, useReducedMotion } from 'motion/react';
-import { Link } from 'react-scroll';
 import NextLink from 'next/link';
 import { usePathname } from 'next/navigation';
-
-import { NAV_ITEMS } from '../Data/NavItems';
+import { Link } from 'react-scroll';
 
 import { SocialIcons } from '@/components/Shared/SocialIcons';
 import { useScrollSpy } from '@/hooks/useScrollSpy';
+
+import { NAV_ITEMS } from '../Data/NavItems';
 
 type NavItemsProps = {
   navbar: boolean;

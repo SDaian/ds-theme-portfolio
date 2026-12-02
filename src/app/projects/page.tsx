@@ -1,10 +1,10 @@
 import { Fragment } from 'react';
 
-import { PROJECT_ITEMS } from '@/components/Projects/Data/ProjectItems';
+import { JsonLd } from '@/components/JsonLd';
 import { ProjectCard } from '@/components/Projects/Components/ProjectCard';
+import { PROJECT_ITEMS } from '@/components/Projects/Data/ProjectItems';
 import { pageMetadata } from '@/lib/site-metadata';
 import { breadcrumbNode, jsonLdGraph } from '@/lib/structured-data';
-import { JsonLd } from '@/components/JsonLd';
 
 const description =
   'Things I have designed and built, with the stack behind each one and links to the live site and source.';
@@ -21,7 +21,7 @@ export default function ProjectsPage() {
       <JsonLd data={jsonLdGraph(breadcrumbNode({ name: 'Projects', path: '/projects' }))} />
       <header className='mb-16 text-center'>
         <h1 className='mb-4 text-4xl font-bold md:text-5xl'>Projects</h1>
-        <div className='bg-brand mx-auto mb-6 h-1 w-16 rounded-full' />
+        <div className='mx-auto mb-6 h-1 w-16 rounded-full bg-brand' />
         <p className='mx-auto max-w-2xl text-gray-600 dark:text-gray-400'>{description}</p>
       </header>
 

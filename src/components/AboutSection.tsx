@@ -91,7 +91,7 @@ const AboutSection = () => {
           <h2 className='mb-4 text-4xl font-bold md:text-5xl' id='about-heading'>
             About me
           </h2>
-          <div className='bg-brand mx-auto h-1 w-16 rounded-full' />
+          <div className='mx-auto h-1 w-16 rounded-full bg-brand' />
         </header>
 
         <div className='flex flex-col items-start gap-12 lg:flex-row lg:gap-16'>

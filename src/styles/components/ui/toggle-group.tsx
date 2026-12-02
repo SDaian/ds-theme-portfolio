@@ -1,11 +1,11 @@
 'use client';
 
-import * as React from 'react';
 import * as ToggleGroupPrimitive from '@radix-ui/react-toggle-group';
 import { type VariantProps } from 'class-variance-authority';
+import * as React from 'react';
 
-import { cn } from '@/styles/lib/utils';
 import { toggleVariants } from '@/styles/components/ui/toggle';
+import { cn } from '@/styles/lib/utils';
 
 const ToggleGroupContext = React.createContext<VariantProps<typeof toggleVariants>>({
   size: 'default',

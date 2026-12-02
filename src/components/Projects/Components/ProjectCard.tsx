@@ -1,5 +1,5 @@
-import Image from 'next/image';
 import { ExternalLink, Github, ImageIcon } from 'lucide-react';
+import Image from 'next/image';
 
 import { Project } from '../Models/Project';
 
@@ -43,7 +43,7 @@ export const ProjectCard = ({ project, index, headingLevel = 'h3' }: ProjectCard
 
       <div className={`flex flex-col gap-5 ${isReversed ? 'md:order-1' : ''}`}>
         <div className='flex items-center gap-3'>
-          <span className='bg-brand h-2 w-2 rounded-full' />
+          <span className='h-2 w-2 rounded-full bg-brand' />
           <span className='text-xs font-medium tracking-wider text-gray-500 uppercase dark:text-gray-400'>
             {eyebrow}
           </span>
@@ -68,7 +68,7 @@ export const ProjectCard = ({ project, index, headingLevel = 'h3' }: ProjectCard
         <div className='flex flex-wrap gap-6 pt-1'>
           {liveUrl && (
             <a
-              className='text-brand-text hover:text-brand-text-hover flex items-center gap-2 font-semibold transition-colors'
+              className='flex items-center gap-2 font-semibold text-brand-text transition-colors hover:text-brand-text-hover'
               href={liveUrl}
               rel='noreferrer'
               target='_blank'
@@ -80,7 +80,7 @@ export const ProjectCard = ({ project, index, headingLevel = 'h3' }: ProjectCard
           )}
           {repoUrl && (
             <a
-              className='text-brand-text hover:text-brand-text-hover flex items-center gap-2 font-semibold transition-colors'
+              className='flex items-center gap-2 font-semibold text-brand-text transition-colors hover:text-brand-text-hover'
               href={repoUrl}
               rel='noreferrer'
               target='_blank'
