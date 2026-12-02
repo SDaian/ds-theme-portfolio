@@ -36,7 +36,7 @@ Pull requests:
 
 ## Architecture
 
-Next.js 16 App Router portfolio + blog, built with **Turbopack** (the default bundler in 16). React 19, TypeScript (strict), Tailwind CSS v4. Requires Node >= 20.9.
+Next.js 16 App Router portfolio + blog, built with **Turbopack** (the default bundler in 16). React 19, TypeScript (strict), Tailwind CSS v4. Runs on Node 26 (`engines` in `package.json`, which Vercel reads to pick the runtime; `.nvmrc` for local version managers).
 
 Deployed at https://daian-scuarissi.vercel.app/
 
