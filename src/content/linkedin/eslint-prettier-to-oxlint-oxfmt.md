@@ -1,4 +1,4 @@
-# LinkedIn Post: Swapping ESLint for Oxlint: 10x Faster Linting
+# LinkedIn Post: Goodbye ESLint and Prettier: 10x Faster Linting
 
 **Published:** 2026-12-02
 **Blog URL:** <https://daian-scuarissi.vercel.app/blog/eslint-prettier-to-oxlint-oxfmt>
