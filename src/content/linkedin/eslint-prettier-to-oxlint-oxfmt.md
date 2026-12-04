@@ -7,7 +7,7 @@
 
 ## Post Content
 
-Goodbye ESLint and Prettier. I moved my portfolio to Oxlint and oxfmt and measured both setups on the same machine:
+🧑‍💻 Goodbye ESLint and Prettier. I moved my portfolio to Oxlint and oxfmt and measured both setups on the same machine:
 
 → Linter: 5.85s → 0.58s (10x faster)
 → pnpm lint: 6.7s → 0.86s
